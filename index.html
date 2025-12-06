@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CODEXAI — авангардное цифровое агентство. Разработка премиальных сайтов, внедрение искусственного интеллекта (AI), Telegram-боты и комплексный цифровой маркетинг." />
+    <meta name="keywords" content="разработка сайтов, веб-студия, AI агентство, telegram боты, react разработка, next.js, дизайн сайтов, codexai" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CODEXAI | Digital Architects" />
+    <meta property="og:description" content="CODEXAI — авангардное цифровое агентство. Разработка премиальных сайтов, внедрение искусственного интеллекта (AI), Telegram-боты и комплексный цифровой маркетинг." />
+    <meta property="og:image" content="https://codexai.agency/og-image.jpg" />
+    <meta property="og:site_name" content="CODEXAI" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/png" href="/img/codexai-logo.png" />
+    <title>CODEXAI | Digital Architects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- SVG Filters for Advanced Distortion -->
+    <svg style="position: absolute; width: 0; height: 0;">
+      <defs>
+        <filter id="liquid">
+          <feTurbulence baseFrequency="0.02" numOctaves="3" result="noise" type="fractalNoise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="20" />
+        </filter>
+        <filter id="glitch-filter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="1" result="noise"/>
+          <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" in="noise" result="coloredNoise"/>
+          <feDisplacementMap in="SourceGraphic" in2="coloredNoise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
